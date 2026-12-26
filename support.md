@@ -70,6 +70,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | QTc Calculator | [Privacy policy](qtc.md) |
 | Rental Deal: Cap Rate and CoC | [Privacy policy](rentaldeal.md) |
 | Revised Cardiac Risk Index | [Privacy policy](revised-cardiac-risk-index.md) |
+| Scope Math: Eyepiece and FOV | [Privacy policy](scopemath.md) |
 | Shop Math: Board Feet | [Privacy policy](shopmath.md) |
 | Tape Math: Feet and Fractions | [Privacy policy](tapemath.md) |
 | Training Math: 1RM and Pace | [Privacy policy](training.md) |
