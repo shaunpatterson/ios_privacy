@@ -46,6 +46,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | CURB-65 Score | [Privacy policy](curb65.md) |
 | Debt Payoff, No Bank Link | [Privacy policy](debtpayoff.md) |
 | Density Altitude and Crosswind | [Privacy policy](densityalt.md) |
+| DoF and ND Photo Calculator | [Privacy policy](photodof.md) |
 | Dough Math: Bakers % | [Privacy policy](doughmath.md) |
 | Due Date and Gestational Age | [Privacy policy](duedate.md) |
 | Electronics Bench | [Privacy policy](electronicsbench.md) |
