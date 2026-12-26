@@ -82,6 +82,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Scope Math: Eyepiece and FOV | [Privacy policy](scopemath.md) |
 | Shop Math: Board Feet | [Privacy policy](shopmath.md) |
 | Stats Quick: p-Value, Sample | [Privacy policy](statsquick.md) |
+| Tangyuan Town | [Privacy policy](tangyuan-town.md) |
 | Tape Math: Feet and Fractions | [Privacy policy](tapemath.md) |
 | Trail Time Hike Planner | [Privacy policy](trailtime.md) |
 | Training Math: 1RM and Pace | [Privacy policy](training.md) |
