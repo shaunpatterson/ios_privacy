@@ -1,6 +1,8 @@
 # ios_privacy
 
-Privacy policies for my iOS apps.
+Privacy policies and support for my iOS apps.
+
+**[Support](support.md)**: contact, common questions, and the privacy policy of every app.
 
 - [Framingham Risk Factors](framingham.md)
 - [Anticoagulant Net Benefit](anticoagulant-net-benefit.md)
