@@ -37,6 +37,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Bike Climb and Gears | [Privacy policy](bikeclimb.md) |
 | BMI Calculator | [Privacy policy](bmi.md) |
 | Boat Math: Scope, Hull Speed | [Privacy policy](boatmath.md) |
+| Brew Bench: Beer and Coffee | [Privacy policy](brewbench.md) |
 | CHA2DS2-VASc Score | [Privacy policy](chadsvasc.md) |
 | Child-Pugh Score | [Privacy policy](childpugh.md) |
 | CKD-EPI eGFR Calculator | [Privacy policy](egfr.md) |
