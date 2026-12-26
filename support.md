@@ -34,6 +34,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Anion Gap Calculator | [Privacy policy](aniongap.md) |
 | Anticoagulant Net Benefit | [Privacy policy](anticoagulant-net-benefit.md) |
 | Apgar Score | [Privacy policy](apgar.md) |
+| Bike Climb and Gears | [Privacy policy](bikeclimb.md) |
 | BMI Calculator | [Privacy policy](bmi.md) |
 | Boat Math: Scope, Hull Speed | [Privacy policy](boatmath.md) |
 | CHA2DS2-VASc Score | [Privacy policy](chadsvasc.md) |
