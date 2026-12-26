@@ -64,6 +64,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Money Math: Percent to Tip | [Privacy policy](moneymath.md) |
 | NIH Stroke Scale | [Privacy policy](nihss.md) |
 | NSTEMI Risks | [Privacy policy](nstemi-risks.md) |
+| Pet Years and Calories | [Privacy policy](petmath.md) |
 | PHQ-9 Depression Screener | [Privacy policy](phq9.md) |
 | Pulmonary Embolism Severity Index (PESI) | [Privacy policy](pesi.md) |
 | QTc Calculator | [Privacy policy](qtc.md) |
