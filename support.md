@@ -35,6 +35,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Anticoagulant Net Benefit | [Privacy policy](anticoagulant-net-benefit.md) |
 | Apgar Score | [Privacy policy](apgar.md) |
 | BMI Calculator | [Privacy policy](bmi.md) |
+| Boat Math: Scope, Hull Speed | [Privacy policy](boatmath.md) |
 | CHA2DS2-VASc Score | [Privacy policy](chadsvasc.md) |
 | Child-Pugh Score | [Privacy policy](childpugh.md) |
 | CKD-EPI eGFR Calculator | [Privacy policy](egfr.md) |
