@@ -62,6 +62,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Glasgow Coma Scale | [Privacy policy](gcs.md) |
 | HAS-BLED Bleeding Score | [Privacy policy](hasbled.md) |
 | HbA1c to Glucose | [Privacy policy](a1c.md) |
+| Hex Bin Dec: Bit Toolkit | [Privacy policy](hexbindec.md) |
 | Home Loan: Payoff, Rent vs Buy | [Privacy policy](homeloan.md) |
 | MedCalcity | [Privacy policy](medcalcity.md) |
 | MELD 3.0 Calculator | [Privacy policy](meld3.md) |
