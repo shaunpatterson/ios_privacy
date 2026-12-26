@@ -45,6 +45,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Debt Payoff, No Bank Link | [Privacy policy](debtpayoff.md) |
 | Density Altitude and Crosswind | [Privacy policy](densityalt.md) |
 | Due Date and Gestational Age | [Privacy policy](duedate.md) |
+| Electronics Bench | [Privacy policy](electronicsbench.md) |
 | Feeds and Speeds: CNC Calc | [Privacy policy](feedsspeeds.md) |
 | FIB-4 Index | [Privacy policy](fib4.md) |
 | Finish Math: Tile and Paint | [Privacy policy](finishmath.md) |
