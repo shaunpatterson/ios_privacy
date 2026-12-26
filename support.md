@@ -65,6 +65,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | HbA1c to Glucose | [Privacy policy](a1c.md) |
 | Hex Bin Dec: Bit Toolkit | [Privacy policy](hexbindec.md) |
 | Home Loan: Payoff, Rent vs Buy | [Privacy policy](homeloan.md) |
+| Kitchen Math: Cups to Grams | [Privacy policy](kitchenmath.md) |
 | MedCalcity | [Privacy policy](medcalcity.md) |
 | MELD 3.0 Calculator | [Privacy policy](meld3.md) |
 | Molar: Lab Solutions | [Privacy policy](molar.md) |
