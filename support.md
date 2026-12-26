@@ -49,6 +49,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Density Altitude and Crosswind | [Privacy policy](densityalt.md) |
 | DoF and ND Photo Calculator | [Privacy policy](photodof.md) |
 | Dough Math: Bakers % | [Privacy policy](doughmath.md) |
+| Drive and Power Cost | [Privacy policy](drivecost.md) |
 | Due Date and Gestational Age | [Privacy policy](duedate.md) |
 | Electronics Bench | [Privacy policy](electronicsbench.md) |
 | Feeds and Speeds: CNC Calc | [Privacy policy](feedsspeeds.md) |
