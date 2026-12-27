@@ -31,6 +31,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | App | Policy |
 |---|---|
 | Amazing OB Wheel | [Privacy policy](amazingobwheel.md) |
+| Ballooning | [Privacy policy](ballooning.md) |
 | Bike Climb and Gears | [Privacy policy](bikeclimb.md) |
 | Boat Math: Scope, Hull Speed | [Privacy policy](boatmath.md) |
 | Brew Bench: Beer and Coffee | [Privacy policy](brewbench.md) |
