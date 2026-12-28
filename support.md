@@ -53,6 +53,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | No Tanks! | [Privacy policy](no-tanks.md) |
 | Pet Years and Calories | [Privacy policy](petmath.md) |
 | Scope Math: Eyepiece and FOV | [Privacy policy](scopemath.md) |
+| Slosh Swing | [Privacy policy](sloshswing.md) |
 | Stats Quick: p-Value, Sample | [Privacy policy](statsquick.md) |
 | Stitchcode | [Privacy policy](stitchcode.md) |
 | Tangyuan Defense | [Privacy policy](tangyuandefense.md) |
