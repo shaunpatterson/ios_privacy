@@ -46,6 +46,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Garage Math: Tires and Gears | [Privacy policy](garagemath.md) |
 | Hex Bin Dec: Bit Toolkit | [Privacy policy](hexbindec.md) |
 | Home Loan & Money Calculators | [Privacy policy](homeloan.md) |
+| Impulse Weave | [Privacy policy](impulseweave.md) |
 | Kitchen Math: Cups to Grams | [Privacy policy](kitchenmath.md) |
 | Molar: Lab Solutions | [Privacy policy](molar.md) |
 | Money Toolkit: Tip, Tax, NPV | [Privacy policy](tvm.md) |
