@@ -50,6 +50,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Home Loan & Money Calculators | [Privacy policy](homeloan.md) |
 | Impulse Weave | [Privacy policy](impulseweave.md) |
 | Kitchen Math: Cups to Grams | [Privacy policy](kitchenmath.md) |
+| Lampwing | [Privacy policy](lampwing.md) |
 | Molar: Lab Solutions | [Privacy policy](molar.md) |
 | Money Toolkit: Tip, Tax, NPV | [Privacy policy](tvm.md) |
 | Nib and Blot | [Privacy policy](nibandblot.md) |
