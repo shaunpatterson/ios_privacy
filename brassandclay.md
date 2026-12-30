@@ -1,6 +1,6 @@
 # Privacy Policy: Brass and Clay
 
-_Last updated 29 December 2026._
+_Last updated 30 December 2026._
 
 Brass and Clay does not collect, store or share personal data.
 
