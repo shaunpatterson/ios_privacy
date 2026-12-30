@@ -55,6 +55,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Money Toolkit: Tip, Tax, NPV | [Privacy policy](tvm.md) |
 | Nib and Blot | [Privacy policy](nibandblot.md) |
 | No Tanks! | [Privacy policy](no-tanks.md) |
+| Parcel Plunge | [Privacy policy](parcelplunge.md) |
 | Pet Years and Calories | [Privacy policy](petmath.md) |
 | Scope Math: Eyepiece and FOV | [Privacy policy](scopemath.md) |
 | Slosh Swing | [Privacy policy](sloshswing.md) |
