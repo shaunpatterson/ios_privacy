@@ -44,6 +44,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Electronics Bench | [Privacy policy](electronicsbench.md) |
 | Feeds and Speeds: CNC Calc | [Privacy policy](feedsspeeds.md) |
 | Flywheel Dash | [Privacy policy](flywheeldash.md) |
+| Frog Dojo | [Privacy policy](frogdojo.md) |
 | Garage Math: Tires and Gears | [Privacy policy](garagemath.md) |
 | Hex Bin Dec: Bit Toolkit | [Privacy policy](hexbindec.md) |
 | Home Loan & Money Calculators | [Privacy policy](homeloan.md) |
