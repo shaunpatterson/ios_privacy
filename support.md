@@ -36,6 +36,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | Boat Math: Scope, Hull Speed | [Privacy policy](boatmath.md) |
 | Brass and Clay | [Privacy policy](brassandclay.md) |
 | Brew Bench: Beer and Coffee | [Privacy policy](brewbench.md) |
+| Brim Roll | [Privacy policy](brimroll.md) |
 | Build Math: Home Projects | [Privacy policy](finishmath.md) |
 | Density Altitude and Crosswind | [Privacy policy](densityalt.md) |
 | DoF and ND Photo Calculator | [Privacy policy](photodof.md) |
