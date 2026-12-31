@@ -58,6 +58,7 @@ Please email me with the page or table you checked it against. Corrections are r
 | No Tanks! | [Privacy policy](no-tanks.md) |
 | Parcel Plunge | [Privacy policy](parcelplunge.md) |
 | Pet Years and Calories | [Privacy policy](petmath.md) |
+| Rowdy Floe | [Privacy policy](rowdyfloe.md) |
 | Scope Math: Eyepiece and FOV | [Privacy policy](scopemath.md) |
 | Slosh Swing | [Privacy policy](sloshswing.md) |
 | Stats Quick: p-Value, Sample | [Privacy policy](statsquick.md) |
